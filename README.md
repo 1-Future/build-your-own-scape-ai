@@ -401,6 +401,17 @@ The game works at level 4. Each level above adds flavor, not functionality.
 
 ---
 
+## Design Philosophy Reference
+
+Analysis and transcripts from key videos that define what makes RuneScape *RuneScape* — and what our AI layer must protect.
+
+- [Design Philosophy Analysis](docs/design-philosophy-analysis.md) — cross-video analysis of core principles and AI implications
+- [Mod Kieren: A Golden Age and Balancing New Content](docs/transcripts/a-golden-age-and-balancing-new-content-in-osrs-mod-kieren.md) — OSRS Design Director on preservation vs. innovation
+- [TheoryWise: Why Runescape's Grinding Works](docs/transcripts/why-runescapes-grinding-works.md) — why players invest thousands of hours and what makes it satisfying
+- [Marstead: RuneScape is Awesome, And Here's Why](docs/transcripts/runescape-is-awesome-and-heres-why.md) — 3.5-hour deep analysis of RuneScape's unique design
+
+---
+
 ## Links
 
 - [Build Your Own Scape](https://github.com/1-Future/build-your-own-scape) — 89 design docs, 832 plugins
